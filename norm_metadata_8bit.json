@@ -1,5 +1,5 @@
 {
-  "version": "4.2.2",
+  "version": "4.2.3",
   "model_format": 4,
   "v4_score_ver": 2,
   "v4_lin_floor": -1.5,
@@ -9,7 +9,7 @@
   "total_clean_chunks": 3024,
   "total_malware_chunks": 2781,
   "total_clean_plugins": 768,
-  "total_malware_plugins": 3038,
+  "total_malware_plugins": 3039,
   "threshold": 0.65,
   "malware_threshold": 0.78,
   "min_contrast_diff": 0.04,
